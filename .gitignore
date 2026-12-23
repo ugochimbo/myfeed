@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# Holds the local SDK path and (untracked) Snap Camera Kit credentials.
+local.properties
